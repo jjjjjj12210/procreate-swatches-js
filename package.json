@@ -1,0 +1,47 @@
+{
+  "name": "procreate-swatches-js",
+  "version": "1.0.0",
+  "description": "Zero-dependency encoder & parser for Procreate 5+ .swatches color palette files (HEX, RGB, Coolors URLs -> .swatches ZIP). Works in Node.js and browsers.",
+  "type": "module",
+  "main": "./src/index.mjs",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.mjs"
+    }
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/swatches.test.mjs"
+  },
+  "keywords": [
+    "procreate",
+    "swatches",
+    "color-palette",
+    "palette",
+    "coolors",
+    "hex",
+    "ipad",
+    "digital-art",
+    "brushes",
+    "zero-dependency"
+  ],
+  "author": "Brusher Studio <julia@mail.brusher.pro> (https://www.brusher.art/)",
+  "license": "MIT",
+  "homepage": "https://www.brusher.art/tools/palette-generator/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jjjjjj12210/procreate-swatches-js.git"
+  },
+  "bugs": {
+    "url": "https://github.com/jjjjjj12210/procreate-swatches-js/issues"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
